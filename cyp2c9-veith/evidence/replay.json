@@ -1,0 +1,7 @@
+{
+  "lock_sha256": "43d96ca4d957b0435a6129a238703da67391337c2bd06c713a88df44548c6d60",
+  "blend_values": 12095,
+  "exact_replay": true,
+  "graph_checkpoint_values_checked": 24190,
+  "alternate_blend_formula_max_error": 1.1102230246251565e-16
+}

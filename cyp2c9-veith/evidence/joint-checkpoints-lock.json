@@ -1,0 +1,123 @@
+{
+  "utc": "2026-12-11T17:09:00.257754+00:00",
+  "validation_lock_sha256": "37853d2ff6dad9f92a98cebb34158337b5a523399d9639c52f63e0978283870d",
+  "full_gin_lock_sha256": "7898efa2f9c5f1f57ef66e783fc55aac4cb17c8e03878f8d9534294e57e9384a",
+  "protocol_sha256": "79aecd10554d771975428f29164e1f38a2c3c3561ca8a1eae9759d6d0bd2210a",
+  "code_sha256": "3f9d0b1ee3e803cfc0d890e888a951d3887b7c37c31e14bd7466f76e09fb8b54",
+  "dev_csv_sha256": "f7d1cb85adac9b1c4bca33936c7ecde2d0e3c127258846786ca7bf6418ddb1a4",
+  "labels_sha256": "7de186b37cb7d4e55d60d7468b8f0629958c3d1358b9e1520cb835c4b050abc9",
+  "ids_sha256": "1ea34c416f35cc13e6c1ca9d86fda9559779eb8a426165ba5d6dc1773539cdef",
+  "development_checkpoint_probabilities_verified": 96730,
+  "jobs": [
+    {
+      "seed": 1,
+      "rows": 9673,
+      "input_columns": 2723,
+      "iterations": 800,
+      "settings": {
+        "rsm": 0.65,
+        "random_strength": 2,
+        "allow_writing_files": false,
+        "border_count": 64,
+        "verbose": 0,
+        "iterations": 800,
+        "thread_count": 8,
+        "loss_function": "Logloss",
+        "depth": 6,
+        "learning_rate": 0.06,
+        "random_seed": 1
+      },
+      "feature_sha256": "38b444164bba31b4da1cccd3889bef6f14d1e85f3d35876aa24718262d45a5ad",
+      "model_sha256": "abc39c12bcae5d00958f6f8e751b999b3556b695d4d6fde29563fe3a5d0e944f",
+      "training_probability_sha256": "2943586cb8f50a89359a907b86f8655c64ab7658a58dd25e2adcb739f6b69e90"
+    },
+    {
+      "seed": 2,
+      "rows": 9673,
+      "input_columns": 2723,
+      "iterations": 800,
+      "settings": {
+        "rsm": 0.65,
+        "random_strength": 2,
+        "allow_writing_files": false,
+        "border_count": 64,
+        "verbose": 0,
+        "iterations": 800,
+        "thread_count": 8,
+        "loss_function": "Logloss",
+        "depth": 6,
+        "learning_rate": 0.06,
+        "random_seed": 2
+      },
+      "feature_sha256": "78568cdacfb404e799c2f8bbb92bb2daa9ca69c422d9616ab36344bd91c71fa5",
+      "model_sha256": "93f7c225fa269e762b3245dc8fb4d459dff684afb181aec493802bb80e228793",
+      "training_probability_sha256": "03dd9178fa050fe4ed393a4ebcb1b973c78682b1f51e13b3b8e7d867b4897869"
+    },
+    {
+      "seed": 3,
+      "rows": 9673,
+      "input_columns": 2723,
+      "iterations": 800,
+      "settings": {
+        "rsm": 0.65,
+        "random_strength": 2,
+        "allow_writing_files": false,
+        "border_count": 64,
+        "verbose": 0,
+        "iterations": 800,
+        "thread_count": 8,
+        "loss_function": "Logloss",
+        "depth": 6,
+        "learning_rate": 0.06,
+        "random_seed": 3
+      },
+      "feature_sha256": "28f6d1a6a3fbf00aaa55e95d53d020001c034193985f6379d24cb26cd9891c01",
+      "model_sha256": "f6cdca5469034cde61b79d775dc5cd7681bb17f14ab79f15e5284b67bf8993ad",
+      "training_probability_sha256": "4b7580ba027822f676affbdebb618bce7f26040ea67e098125b39b63a9b32194"
+    },
+    {
+      "seed": 4,
+      "rows": 9673,
+      "input_columns": 2723,
+      "iterations": 800,
+      "settings": {
+        "rsm": 0.65,
+        "random_strength": 2,
+        "allow_writing_files": false,
+        "border_count": 64,
+        "verbose": 0,
+        "iterations": 800,
+        "thread_count": 8,
+        "loss_function": "Logloss",
+        "depth": 6,
+        "learning_rate": 0.06,
+        "random_seed": 4
+      },
+      "feature_sha256": "ea6edf588697b0eb4e24d1e153ae7e8408cf3214ad5843eefa540863f8a0a49b",
+      "model_sha256": "b6930580da32856f49e66f9643dad20d84f157a7f5909a78625053e321895dad",
+      "training_probability_sha256": "d443053ed092e76e2430e602421839fa4aa1162d63066ce0cdf73445b9b32346"
+    },
+    {
+      "seed": 5,
+      "rows": 9673,
+      "input_columns": 2723,
+      "iterations": 800,
+      "settings": {
+        "rsm": 0.65,
+        "random_strength": 2,
+        "allow_writing_files": false,
+        "border_count": 64,
+        "verbose": 0,
+        "iterations": 800,
+        "thread_count": 8,
+        "loss_function": "Logloss",
+        "depth": 6,
+        "learning_rate": 0.06,
+        "random_seed": 5
+      },
+      "feature_sha256": "c52dfa4763b503a306867f3c2a1268b4b86b216524e96419cb8d370edf2b4a25",
+      "model_sha256": "4ac0eba189c8542b2f7f419a10c82f1e9d72400eae9a85359254a51b0c83ebbb",
+      "training_probability_sha256": "6b199afa672eafe4b0fc0f75c23a00bc739a74613aff23feffea53418b0f1e86"
+    }
+  ]
+}

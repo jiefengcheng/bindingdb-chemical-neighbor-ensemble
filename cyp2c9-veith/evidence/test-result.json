@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-11T17:12:23.819513+00:00",
+  "dataset": "CYP2C9_Veith",
+  "rows": 2419,
+  "positives": 770,
+  "csv_sha256": "e62409b62d6adc69c25eb47d83bfb88379878d70656e0191a8f555ef733e2519",
+  "pytdc": "1.1.15",
+  "predictions_lock_sha256": "43d96ca4d957b0435a6129a238703da67391337c2bd06c713a88df44548c6d60",
+  "replay_sha256": "9070d3e290c11782c0fb62b74148f754438340d7badc17870c949448ae7be86e",
+  "code_sha256": "87fcce900d43fc11eff90e186d364e704b24e91ed20f11822d788ccf2c6a2676",
+  "incumbent": {
+    "per_seed": [
+      0.8037596718269339,
+      0.8056835143367763,
+      0.805242182153115,
+      0.805475849448584,
+      0.8082885560193999
+    ],
+    "unrounded_mean": 0.8056899547569618,
+    "unrounded_population_sd": 0.0014645889237561067,
+    "tdc_mean": 0.806,
+    "tdc_sd": 0.001
+  },
+  "joint_blend": {
+    "per_seed": [
+      0.8108464762981613,
+      0.8084975856335973,
+      0.8093670637997974,
+      0.8086591179397767,
+      0.8116244265816173
+    ],
+    "unrounded_mean": 0.8097989340505901,
+    "unrounded_population_sd": 0.001233609997015395,
+    "tdc_mean": 0.81,
+    "tdc_sd": 0.001
+  },
+  "gains": [
+    0.007086804471227448,
+    0.0028140712968209858,
+    0.0041248816466823435,
+    0.00318326849119277,
+    0.0033358705622174023
+  ],
+  "mean_gain": 0.00410897929362819,
+  "wins": 5,
+  "losses": 0,
+  "paired_scaffold_interval": {
+    "draws": 5000,
+    "seed": 42019,
+    "test_scaffolds": 1421,
+    "percentile_95": [
+      0.0015923558292285167,
+      0.006674189890391367
+    ]
+  },
+  "leaderboard_sha256": "c7f4563eb18c4208027833ac6bc8250175c5f3b5d46433a4564e8e2cf8792f4a",
+  "placement": {
+    "place_if_added": 5,
+    "posted_entries": 20,
+    "tied": 0,
+    "nearest_above": {
+      "rank": 4,
+      "model": "MiniMol",
+      "mean": 0.823,
+      "sd": 0.006
+    },
+    "nearest_below": {
+      "rank": 5,
+      "model": "ADMETrix",
+      "mean": 0.789,
+      "sd": 0.004
+    },
+    "leader": {
+      "rank": 1,
+      "model": "MapLight + GNN",
+      "mean": 0.859,
+      "sd": 0.001
+    },
+    "gap_to_first": 0.049
+  }
+}

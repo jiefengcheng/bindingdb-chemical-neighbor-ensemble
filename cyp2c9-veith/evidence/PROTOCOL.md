@@ -1,0 +1,7 @@
+# Locked joint CatBoost readout on CYP2C9_Veith
+
+Use the five seed-specific full-development GFS GIN+ encoders already frozen at epochs 8 and 12. Concatenate their two 80-channel sum-pooled embeddings, in checkpoint order, with the 2,563 existing chemical features. Fit one fresh 800-tree CatBoost classifier per seed on all 9,673 development rows, with that seed's exact settings from the promoted validation run. Use the validated native MLX precision and batches of 64. Freeze the five fitted trees before computing any new test predictions.
+
+For each official test molecule and each seed use 80% of the frozen fingerprint, neighbor and molecular-similarity ensemble probability plus 20% of the new joint tree probability. The paired incumbent uses the same 80% component and 20% of the previous GIN+ probability. Reproduce the earlier per-checkpoint GIN+ probabilities on the test inputs to verify the graph embeddings and order. Freeze all predictions and repeat inference from the checkpoints in a new process before label scoring.
+
+Use PyTDC's five-seed mean AUPRC and population SD. Calculate unrounded scores and paired changes, and the established 5,000-draw paired test-scaffold bootstrap. Compare the displayed mean with the posted CYP2C9_Veith leaderboard. This public test has previously been evaluated with predecessor models. Only the preselected joint blend and its paired incumbent receive test scores in this run. The S³GNN assessment is separate and uses development information for CYP2C9. No submission is part of this run.

@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-11T17:10:11.730719+00:00",
+  "prediction_sha256": "9687b4e3932bc9823e0fc8de5a09cb263eb0470b66d439619acd9716b4bf0615",
+  "joint_lock_sha256": "d1ed6f58e3604c36b7fde85a2217d5c03a2dab5be79444e22c561532b780abb3",
+  "incumbent_lock_sha256": "64fc62b64356ef4ddebbd9d681d28d8fa5e7f804956f138b0fc50d44d46dfa60",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "rows": 2419,
+  "formula": "0.8 * prior chemistry/neighbor/SVM stack + 0.2 * joint CatBoost"
+}
