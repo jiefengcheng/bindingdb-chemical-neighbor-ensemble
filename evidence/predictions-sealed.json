@@ -1,0 +1,13 @@
+{
+  "file": "test-predictions.npz",
+  "sha256": "e94aa6ac111c911bb5ded7571e67ba20418eee8e7a84e89d7a605194f9b3d8f6",
+  "shape": [
+    5,
+    49028
+  ],
+  "test_years": {
+    "2019": 42009,
+    "2020": 6947,
+    "2021": 72
+  }
+}

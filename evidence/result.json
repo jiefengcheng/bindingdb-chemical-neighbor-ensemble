@@ -1,0 +1,56 @@
+{
+  "rows": 49028,
+  "predictions_sha256": "e94aa6ac111c911bb5ded7571e67ba20418eee8e7a84e89d7a605194f9b3d8f6",
+  "seeds": [
+    {
+      "seed": 1,
+      "ensemble_pcc": 0.570217953115091,
+      "baseline_pcc": 0.5298137471883048,
+      "difference": 0.040404205926786285
+    },
+    {
+      "seed": 2,
+      "ensemble_pcc": 0.5732344843269784,
+      "baseline_pcc": 0.5322220121208069,
+      "difference": 0.041012472206171546
+    },
+    {
+      "seed": 3,
+      "ensemble_pcc": 0.575464518146861,
+      "baseline_pcc": 0.558485978522876,
+      "difference": 0.01697853962398499
+    },
+    {
+      "seed": 4,
+      "ensemble_pcc": 0.5685661823660036,
+      "baseline_pcc": 0.5397703878988482,
+      "difference": 0.02879579446715541
+    },
+    {
+      "seed": 5,
+      "ensemble_pcc": 0.5820619665236738,
+      "baseline_pcc": 0.5248479719538375,
+      "difference": 0.057213994569836335
+    }
+  ],
+  "ensemble": {
+    "mean": 0.5739090208957216,
+    "population_sd": 0.004722605183774452,
+    "sample_sd": 0.005280033110906281,
+    "tdc": [
+      0.574,
+      0.005
+    ]
+  },
+  "baseline": {
+    "mean": 0.5370280195369347,
+    "population_sd": 0.011759775338035638,
+    "sample_sd": 0.013147828527986629,
+    "tdc": [
+      0.537,
+      0.012
+    ]
+  },
+  "mean_paired_gain": 0.03688100135878691,
+  "seeds_improved": 5
+}

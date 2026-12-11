@@ -1,0 +1,5 @@
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+rdkit==2026.3.2
+mlx @ git+https://github.com/ml-explore/mlx.git@4367c73b60541ddd5a266ce4644fd93d20223b6e

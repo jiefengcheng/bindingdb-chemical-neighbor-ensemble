@@ -1,0 +1,45 @@
+{
+  "earlier": {
+    "per_seed": [
+      0.570217953115091,
+      0.5732344843269784,
+      0.575464518146861,
+      0.5685661823660036,
+      0.5820619665236738
+    ],
+    "mean": 0.5739090208957216,
+    "population_sd": 0.004722605183774452,
+    "tdc": {
+      "bindingdb_patent": [
+        0.574,
+        0.005
+      ]
+    },
+    "official_evaluate_many_checked": true
+  },
+  "final_challenger": {
+    "per_seed": [
+      0.5649367616386487,
+      0.5696825638931069,
+      0.5668913050421839,
+      0.5695917813754192,
+      0.5748512685409133
+    ],
+    "mean": 0.5691907360980545,
+    "population_sd": 0.0033414979070207013,
+    "tdc": {
+      "bindingdb_patent": [
+        0.569,
+        0.003
+      ]
+    },
+    "official_evaluate_many_checked": true
+  },
+  "mean_difference": -0.004718284797667116,
+  "seeds_better": 1,
+  "seeds_worse": 4,
+  "public_leader_displayed_mean": 0.588,
+  "retained_mean_gap": 0.014,
+  "retained_model": "GFS Chemical-Neighbor Ensemble",
+  "submission_status": "local review only"
+}

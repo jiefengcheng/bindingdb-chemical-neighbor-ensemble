@@ -1,0 +1,9 @@
+{
+  "reference": "Locked 0.574 test ensemble; the already-validated 16-neighbor residual correction is the fallback finalist.",
+  "challenger": "One whole-target kernel correction. Mix Tanimoto kernels for chiral Morgan radius 2, feature-Morgan radius 2, and topological atom-pair fingerprints at 0.5, 0.25 and 0.25. Regularization 0.25. Use a neural residual predictor and a target-mean-centered predictor, blended with the local correction. No hyperparameter sweep.",
+  "identity": "One observation per distinct training drug and target, averaged over repeats. Exclude the query drug from its own chemical evidence. Check the full-kernel leave-one-out algebra against explicit deletion. Normalize neural features only using the seed's training split.",
+  "calibration": "Use the established year-forward calibration and two similarity bins, with a convex squared-error fit and 0.01 regularization toward the local predictor. Historical calibration examples for official seed s use only that seed's training rows.",
+  "validation_gate": "Choose the whole-target extension only if it beats the previous local correction on overall Pearson in both 2017 and 2018, with at least as high unseen-drug Pearson in both. Also require a positive mean gain and at least three improvements out of the five official validation splits. Otherwise choose the previously validated local correction.",
+  "test": "Freeze one selected recipe and the five independent calibrations. Rebuild and verify validation outputs, seal five test vectors, then run PyTDC evaluate_many once on the selected vectors. Do not score alternatives on the official test. Preserve existing results and disclose prior evaluations of that split.",
+  "success": "Compare the five-seed TDC-reported mean with 0.588: below means a remaining gap, equal means a tie at reporting precision, greater means a higher mean. Report variation across runs. Keep any updated submission local for review."
+}

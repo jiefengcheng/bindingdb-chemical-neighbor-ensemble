@@ -1,0 +1,10 @@
+{
+  "prediction_sha256": "1b49138ee6a35154a1bc1691cbead345494bc83fde53b852afbc0a1f01e61d91",
+  "model_lock_sha256": "12dcd2ab3a3a4de692d5bf5bb4d9319b0811dbb76ef5127bdfb19bba822807f5",
+  "shape": [
+    5,
+    49028
+  ],
+  "model": "whole",
+  "test_scores_read_for_this_candidate": false
+}
