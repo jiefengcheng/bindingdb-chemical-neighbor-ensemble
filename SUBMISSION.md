@@ -12,7 +12,7 @@
 | Trainable parameters | 254,722 per run across the two regressors, in addition to a frozen ESM-2 8M feature encoder. |
 | Contact / affiliation / email | CHENG JIEFENG (jiefengcheng@gmail.com) |
 | Public code or archival URL | [Standalone reproducibility package](https://github.com/jiefengcheng/bindingdb-chemical-neighbor-ensemble) |
-| Paper or technical description | Enclosed method and evaluation note. |
+| Paper URL | [Public preprint](https://github.com/jiefengcheng/bindingdb-chemical-neighbor-ensemble/releases/tag/bindingdb-preprint-v1) |
 
 ## Short model description
 
